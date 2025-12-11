@@ -1,0 +1,6 @@
+build:
+  hello-service:
+    context: .
+
+deploy:
+  compose: docker-compose.yaml

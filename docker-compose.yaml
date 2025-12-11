@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  hello-service:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      # Uncomment or change this to override the default
+      HELLO_SUBJECT: ${MY_VAR:-Jonathan}
+    # restart: unless-stopped   # Optional, if you want it to restart automatically
